@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* RESET DEFAULT PAGE SPACING */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  color: white;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* REMOVE WHITE BACKGROUND FROM ROOT */
+#root {
+  background: #000 !important;
+}
+
+/* FULL WIDTH PAGE */
+.page {
+  width: 100%;
+  min-height: 100vh;
+  background: #000;
+}
+
+/* HEADER FIX */
+.header {
+  background: #000;
+  padding: 20px;
+  margin: 0;
+  border: none;
+}
+
+/* BUTTON FIX (blue buttons) */
+.button {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #3b82f6;
+}
+
+/* DARK CARD */
+.card {
+  background: #0d1117 !important;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 1px solid #1e293b;
+  color: white;
+}
+
+/* SERVICE ITEMS */
+.service-item {
+  background: #111827 !important;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  border: 1px solid #1f2937;
+}
+
+/* INPUTS DARK */
+.input, input, select {
+  background: #1f2937;
+  color: white;
+  border: 1px solid #334155;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* LOGS */
+.logs {
+  background: #0d1117 !important;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.log-item {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #111827 !important;
+  border-radius: 6px;
+  border: 1px solid #1f2937;
+}
+
+/* CHART BACKGROUND FIX */
+canvas {
+  background: #0d1117 !important;
+  border-radius: 10px;
+}
